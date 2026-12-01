@@ -21,7 +21,7 @@ Course materials and coursework for **BIOENG 1340/2340 (Fall 2026)**: medical im
 - **Week11** — CT Artifacts, Contrast Agents, Dosimetry & Group Statistics
 - **Week12** — Nuclear Imaging, Ultrasound Physics & Project Stand-ups
 - **Week13** — Ultrasound Image Formation, Doppler & Midterm Project Presentations
-- **Week14** — Segmentation: Thresholds, Watershed & Active Contours
+- **Week14** — Segmentation, Active Contours & Registration
 
 ## Tools
 

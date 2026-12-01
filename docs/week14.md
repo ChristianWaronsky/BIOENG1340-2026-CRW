@@ -1,12 +1,18 @@
 ---
-title: "Week 14 — Segmentation: Thresholds, Watershed & Active Contours"
+title: "Week 14 — Segmentation, Active Contours & Registration"
 ---
 
-Hands-on companions to the segmentation lecture, using **synthetic images with known ground truth** so every method can be scored (Dice coefficient). The first notebook covers the simple, rule-based methods (thresholding, isocontouring, region growing, watershed); the second covers **active contours**, in which a curve is evolved by a PDE with physics-based regularization toward the edges of the object, including the **geodesic active contour** algorithm used in ITK-SNAP and available in SimpleITK.
+Hands-on companions to the segmentation and registration lectures, using **synthetic images with known ground truth** so every method can be scored (Dice coefficient). The first notebook covers the simple, rule-based methods (thresholding, isocontouring, region growing, watershed); the second covers **active contours**, in which a curve is evolved by a PDE with physics-based regularization toward the edges of the object, including the **geodesic active contour** algorithm used in ITK-SNAP and available in SimpleITK.
 
 [Browse this week on GitHub](https://github.com/menonpg/BIOENG1340-2026/tree/main/Week14)
 
 ## Notebooks
+
+### [Week 14 — Registration and atlas-based segmentation on synthetic images]({{ '/notebooks/week14-registration-atlas-segmentation/' | relative_url }})
+
+**Registration** is the process of finding the transformation that moves one object (a surface, a point set, or an image) into alignment with another. Once you have it, you can **transfer information** between the two. The most useful case is an **atlas**: if an atlas has been perfectly segmented (chambers of the heart, the hippocampus in the brain), mapping the atlas onto a patient tells you where those regions are in the patient **without ever segmenting the patient image**.
+
+[View on GitHub](https://github.com/menonpg/BIOENG1340-2026/blob/main/Week14/Registration_Atlas_Segmentation.ipynb) · [nbviewer](https://nbviewer.org/github/menonpg/BIOENG1340-2026/blob/main/Week14/Registration_Atlas_Segmentation.ipynb) · [Open in Colab](https://colab.research.google.com/github/menonpg/BIOENG1340-2026/blob/main/Week14/Registration_Atlas_Segmentation.ipynb) · [Download](https://raw.githubusercontent.com/menonpg/BIOENG1340-2026/main/Week14/Registration_Atlas_Segmentation.ipynb)
 
 ### [Week 14 — Active contours and level sets on synthetic images]({{ '/notebooks/week14-segmentation-activecontours-levelsets/' | relative_url }})
 

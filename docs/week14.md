@@ -1,8 +1,8 @@
 ---
-title: "Week 14 — Segmentation, Active Contours & Registration"
+title: "Week 14 — Segmentation, Registration & Shape Analysis"
 ---
 
-Hands-on companions to the segmentation and registration lectures, using **synthetic images with known ground truth** so every method can be scored (Dice coefficient). The first notebook covers the simple, rule-based methods (thresholding, isocontouring, region growing, watershed); the second covers **active contours**, in which a curve is evolved by a PDE with physics-based regularization toward the edges of the object, including the **geodesic active contour** algorithm used in ITK-SNAP and available in SimpleITK.
+Hands-on companions to the segmentation and registration lectures, using **synthetic images with known ground truth** so every method can be scored (Dice coefficient). The first notebook covers the simple, rule-based methods (thresholding, isocontouring, region growing, watershed); the second covers **active contours**, in which a curve is evolved by a PDE with physics-based regularization toward the edges of the object, including the **geodesic active contour** algorithm used in ITK-SNAP and available in SimpleITK. Later notebooks cover registration (atlas-based segmentation and mutual information) and **shape analysis** with spherical harmonics and Laplace–Beltrami eigenfunctions.
 
 [Browse this week on GitHub](https://github.com/menonpg/BIOENG1340-2026/tree/main/Week14)
 
@@ -31,5 +31,11 @@ Rule-based methods (threshold, region growing, watershed) look only at intensiti
 The simple, rule-based segmentation methods behind most tools (including what you have used in ITK-SNAP and ParaView) are worth understanding on **synthetic images where the true answer is known**. We build a noisy image with two touching discs and an ellipse on a shaded background, then compare:
 
 [View on GitHub](https://github.com/menonpg/BIOENG1340-2026/blob/main/Week14/Segmentation_Classical_Methods.ipynb) · [nbviewer](https://nbviewer.org/github/menonpg/BIOENG1340-2026/blob/main/Week14/Segmentation_Classical_Methods.ipynb) · [Open in Colab](https://colab.research.google.com/github/menonpg/BIOENG1340-2026/blob/main/Week14/Segmentation_Classical_Methods.ipynb) · [Download](https://raw.githubusercontent.com/menonpg/BIOENG1340-2026/main/Week14/Segmentation_Classical_Methods.ipynb)
+
+### [Week 14 — Shape analysis: surface correspondence, spherical harmonics (SPHARM), and Laplace–Beltrami bases]({{ '/notebooks/week14-shape-analysis-spherical-harmonics/' | relative_url }})
+
+Registration and segmentation give us **surfaces** (meshes of an organ). To ask *how does this child's brain differ in shape from a standard atlas?* we have to compare surfaces, and that is not trivial:
+
+[View on GitHub](https://github.com/menonpg/BIOENG1340-2026/blob/main/Week14/Shape_Analysis_Spherical_Harmonics.ipynb) · [nbviewer](https://nbviewer.org/github/menonpg/BIOENG1340-2026/blob/main/Week14/Shape_Analysis_Spherical_Harmonics.ipynb) · [Open in Colab](https://colab.research.google.com/github/menonpg/BIOENG1340-2026/blob/main/Week14/Shape_Analysis_Spherical_Harmonics.ipynb) · [Download](https://raw.githubusercontent.com/menonpg/BIOENG1340-2026/main/Week14/Shape_Analysis_Spherical_Harmonics.ipynb)
 
 <p class="backlinks"><a href="{{ '/' | relative_url }}">← Home</a> · <a href="{{ '/notebooks/' | relative_url }}">All notebooks</a></p>

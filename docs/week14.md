@@ -14,6 +14,12 @@ Hands-on companions to the segmentation and registration lectures, using **synth
 
 [View on GitHub](https://github.com/menonpg/BIOENG1340-2026/blob/main/Week14/Registration_Atlas_Segmentation.ipynb) · [nbviewer](https://nbviewer.org/github/menonpg/BIOENG1340-2026/blob/main/Week14/Registration_Atlas_Segmentation.ipynb) · [Open in Colab](https://colab.research.google.com/github/menonpg/BIOENG1340-2026/blob/main/Week14/Registration_Atlas_Segmentation.ipynb) · [Download](https://raw.githubusercontent.com/menonpg/BIOENG1340-2026/main/Week14/Registration_Atlas_Segmentation.ipynb)
 
+### [Week 14 — Mutual information and image registration in ITK]({{ '/notebooks/week14-registration-mutual-information/' | relative_url }})
+
+In the last notebook the atlas and the patient had the **same contrast**, so the squared difference of intensities was a fine cost function. Across **modalities** (T1 vs T2 MRI, CT vs MRI, PET vs MRI) the same tissue has *different* intensities, and a pixel-by-pixel difference is meaningless. **Mutual information (MI)** measures instead how well the intensity in one image **predicts** the intensity in the other, whatever the mapping is.
+
+[View on GitHub](https://github.com/menonpg/BIOENG1340-2026/blob/main/Week14/Registration_Mutual_Information.ipynb) · [nbviewer](https://nbviewer.org/github/menonpg/BIOENG1340-2026/blob/main/Week14/Registration_Mutual_Information.ipynb) · [Open in Colab](https://colab.research.google.com/github/menonpg/BIOENG1340-2026/blob/main/Week14/Registration_Mutual_Information.ipynb) · [Download](https://raw.githubusercontent.com/menonpg/BIOENG1340-2026/main/Week14/Registration_Mutual_Information.ipynb)
+
 ### [Week 14 — Active contours and level sets on synthetic images]({{ '/notebooks/week14-segmentation-activecontours-levelsets/' | relative_url }})
 
 Rule-based methods (threshold, region growing, watershed) look only at intensities. **Active contours** instead evolve a curve (or surface) from an initial guess under a **PDE** that balances

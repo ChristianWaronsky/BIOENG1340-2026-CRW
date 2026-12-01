@@ -3,7 +3,7 @@ title: "Week 14 — Mutual information and image registration in ITK"
 week: Week14
 ---
 
-*Week14 · 8 code cells*
+*Week14 · 9 code cells*
 
 In the last notebook the atlas and the patient had the **same contrast**, so the squared difference of intensities was a fine cost function. Across **modalities** (T1 vs T2 MRI, CT vs MRI, PET vs MRI) the same tissue has *different* intensities, and a pixel-by-pixel difference is meaningless. **Mutual information (MI)** measures instead how well the intensity in one image **predicts** the intensity in the other, whatever the mapping is.
 

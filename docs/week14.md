@@ -32,10 +32,22 @@ The simple, rule-based segmentation methods behind most tools (including what yo
 
 [View on GitHub](https://github.com/menonpg/BIOENG1340-2026/blob/main/Week14/Segmentation_Classical_Methods.ipynb) · [nbviewer](https://nbviewer.org/github/menonpg/BIOENG1340-2026/blob/main/Week14/Segmentation_Classical_Methods.ipynb) · [Open in Colab](https://colab.research.google.com/github/menonpg/BIOENG1340-2026/blob/main/Week14/Segmentation_Classical_Methods.ipynb) · [Download](https://raw.githubusercontent.com/menonpg/BIOENG1340-2026/main/Week14/Segmentation_Classical_Methods.ipynb)
 
+### [Week 14 — Comparing segmentations: Dice, Jaccard, and surface distances]({{ '/notebooks/week14-segmentation-overlap-metrics/' | relative_url }})
+
+Once a segmentation exists (by thresholding, an active contour, or an atlas) the next question is *how good is it?* The usual answer is to compare it with a reference mask using **set theory**. For a segmentation mask and a reference mask (2-D pixels or 3-D voxels):
+
+[View on GitHub](https://github.com/menonpg/BIOENG1340-2026/blob/main/Week14/Segmentation_Overlap_Metrics.ipynb) · [nbviewer](https://nbviewer.org/github/menonpg/BIOENG1340-2026/blob/main/Week14/Segmentation_Overlap_Metrics.ipynb) · [Open in Colab](https://colab.research.google.com/github/menonpg/BIOENG1340-2026/blob/main/Week14/Segmentation_Overlap_Metrics.ipynb) · [Download](https://raw.githubusercontent.com/menonpg/BIOENG1340-2026/main/Week14/Segmentation_Overlap_Metrics.ipynb)
+
 ### [Week 14 — Shape analysis: surface correspondence, spherical harmonics (SPHARM), and Laplace–Beltrami bases]({{ '/notebooks/week14-shape-analysis-spherical-harmonics/' | relative_url }})
 
 Registration and segmentation give us **surfaces** (meshes of an organ). To ask *how does this child's brain differ in shape from a standard atlas?* we have to compare surfaces, and that is not trivial:
 
 [View on GitHub](https://github.com/menonpg/BIOENG1340-2026/blob/main/Week14/Shape_Analysis_Spherical_Harmonics.ipynb) · [nbviewer](https://nbviewer.org/github/menonpg/BIOENG1340-2026/blob/main/Week14/Shape_Analysis_Spherical_Harmonics.ipynb) · [Open in Colab](https://colab.research.google.com/github/menonpg/BIOENG1340-2026/blob/main/Week14/Shape_Analysis_Spherical_Harmonics.ipynb) · [Download](https://raw.githubusercontent.com/menonpg/BIOENG1340-2026/main/Week14/Shape_Analysis_Spherical_Harmonics.ipynb)
+
+### [Week 14 — Shape interpolation with spherical harmonics: from 30 cardiac phases to 500]({{ '/notebooks/week14-shape-interpolation-cardiac-motion/' | relative_url }})
+
+A gated cardiac scan gives a limited number of **phases** (say 30) of the cardiac cycle. Suppose we want the shape at 500 time points, for a smooth movie or to resample the motion. We could interpolate between neighbouring phases, but only if we know which point on one surface **corresponds** to which point on the next. If two surfaces are defined on the same **point map** (the same parameterization), the problem becomes ordinary interpolation of a few numbers. This is the idea behind interpolating shape motion with spherical harmonics:
+
+[View on GitHub](https://github.com/menonpg/BIOENG1340-2026/blob/main/Week14/Shape_Interpolation_Cardiac_Motion.ipynb) · [nbviewer](https://nbviewer.org/github/menonpg/BIOENG1340-2026/blob/main/Week14/Shape_Interpolation_Cardiac_Motion.ipynb) · [Open in Colab](https://colab.research.google.com/github/menonpg/BIOENG1340-2026/blob/main/Week14/Shape_Interpolation_Cardiac_Motion.ipynb) · [Download](https://raw.githubusercontent.com/menonpg/BIOENG1340-2026/main/Week14/Shape_Interpolation_Cardiac_Motion.ipynb)
 
 <p class="backlinks"><a href="{{ '/' | relative_url }}">← Home</a> · <a href="{{ '/notebooks/' | relative_url }}">All notebooks</a></p>
